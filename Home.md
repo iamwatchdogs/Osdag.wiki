@@ -10,6 +10,8 @@ This project empowers users to create steel connections, members, and systems ef
 
 This project is developed aiming for students to get a better understanding & of visualization structure design and to get some hands-on opportunities to contribute to a real open-source project to gain a better understanding of a real-world software project where people actually use it to learn and design structures.
 
+<!--
+
 ## My Report
 
 <table align="center">
@@ -47,3 +49,5 @@ This project is developed aiming for students to get a better understanding & of
     <td colspan="3"  align="center"><b>--- Gave me Permission till 31-05-2023 due to my semester exams ---</b></td>
   </tr>
 </table>
+
+-->
