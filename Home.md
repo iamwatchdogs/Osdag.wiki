@@ -4,11 +4,11 @@ This is a cross-platform free/libre and open-source software for steel structure
 
 ## Project Osdag Introduction
 
-This project empowers users to create steel connections, members, and systems effortlessly through a user-friendly graphical interface. With its interactive GUI, you can visualize the designed component in a clean 3D format and export the CAD model to any drafting software for the hassle-free creation of construction drawings. The design process adheres to industry best practices to ensure optimal results. *visit [**https://osdag.fossee.in/**](https://osdag.fossee.in/ "goto original website") for more details...*
+This project empowers users to effortlessly create steel connections, members, and systems through a user-friendly graphical interface. With its interactive GUI, you can visualize the designed component in a clean 3D format and export the CAD model to any drafting software for the hassle-free creation of construction drawings. The design process adheres to industry best practices to ensure optimal results. *visit [**https://osdag.fossee.in/**](https://osdag.fossee.in/ "goto original website") for more details...*
 
 **Osdag** is primarily built upon `Python` and other Python-based **FLOSS** tools, such as `PyQt`, `OpenCascade`, `PythonOCC`, and `svgwrite`. It uses `SQLite` for managing steel section databases. Osdag is currently under development but you still can check out the beta version of Osdag containing some shear connection design modules.
 
-This project is developed aiming for students to get a better understanding & of visualization structure design and to get some hands-on opportunities to contribute to a real open-source project to gain a better understanding of a real-world software project where people actually use it to learn and design structures.
+This project aims for students to better understand & of visualization structure design and to get some hands-on opportunities to contribute to a real open-source project to gain a better understanding of a real-world software project where people actually use it to learn and design structures.
 
 ## My Report
 
@@ -45,5 +45,15 @@ This project is developed aiming for students to get a better understanding & of
   </tr>
   <tr align="center">
     <td colspan="3"  align="center"><b>--- Gave me Permission till 31-05-2023 due to my semester exams ---</b></td>
+  </tr>
+  <tr>
+    <td align="center">01-05-2023</td>
+    <td align="center">Resolved the Ubuntu VM sudo-user problem, and tried to run the project within the system but failed.</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td align="center">02-05-2023</td>
+    <td align="center">Got updates regarding the project from<a href="https://github.com/GOTAM672" title="goto @GOTAM672 profile" traget="_blank">@GOTAM672</a> and He helped me to successfully execute the project within my VM.</td>
+    <td align="center">-</td>
   </tr>
 </table>
