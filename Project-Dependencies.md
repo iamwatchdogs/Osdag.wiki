@@ -1,4 +1,3 @@
-## Project Dependencies
 This project is developed being developed using the Miniconda package manager. The environment requires the following dependencies to build & run the project without any issues. Below is the YAML file which is an exported version of the required dependencies for the Miniconda environment *( You can create a new environment using them if the Miniconda package manager is able to locate the required module's repositories)*:
 ```yml
 name: base
