@@ -8,7 +8,7 @@ This project empowers users to effortlessly create steel connections, members, a
 
 **Osdag** is primarily built upon `Python` and other Python-based **FLOSS** tools, such as `PyQt`, `OpenCascade`, `PythonOCC`, and `svgwrite`. It uses `SQLite` for managing steel section databases. Osdag is currently under development but you still can check out the beta version of Osdag containing some shear connection design modules.
 
-This project aims for students to better understand & of visualization structure design and to get some hands-on opportunities to contribute to a real open-source project to gain a better understanding of a real-world software project where people actually use it to learn and design structures.
+This project aims for students to better understand & of visualization structure design and to get some hands-on opportunities to contribute to a real open-source project to better understand a real-world software project where people actually use it to learn and design structures.
 
 ## My Report
 
@@ -55,5 +55,33 @@ This project aims for students to better understand & of visualization structure
     <td align="center">02-05-2023</td>
     <td align="center">Got updates regarding the project from<a href="https://github.com/GOTAM672" title="goto @GOTAM672 profile" traget="_blank">@GOTAM672</a> and He helped me to successfully execute the project within my VM.</td>
     <td align="center">-</td>
+  </tr>
+  <tr>
+    <td align="center">03-05-2023</td>
+    <td align="center">Reported to my respective mentors that my exams are over & have successfully set up the project in my VM.</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td align="center">04-05-2023</td>
+    <td align="center">Review the basic Python concepts required to understand the project.</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td align="center">05-05-2023</td>
+    <td align="center">Review the project files and try out understand the modules.</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td align="center">06-05-2023</td>
+    <td align="center">Had to set up the VM again from scratch due to some unknown issue.</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td align="center">07-05-2023</td>
+    <td align="center" rowspan="2">Reading the Documentation given my mentors</td>
+    <td align="center" rowspan="2"><a href="https://drive.google.com/drive/folders/1H3WVOoegyfATZ-HNCgjrJ3VXI1zjh5sd" title="G=goto Documentation" target="_blank">Documentation Source link</a></td>
+  </tr>
+  <tr>
+    <td align="center">08-05-2023</td>
   </tr>
 </table>
