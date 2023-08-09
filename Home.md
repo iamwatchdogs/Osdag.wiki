@@ -247,7 +247,7 @@ This project aims for students to better understand & of visualization structure
   <tr>
     <td align="center">22-07-2023</td>
     <td align="center" rowspan="6">Started working on converting `table_widget` into popup dialog.</td>
-    <td align="center" rowspan="6">-</td>
+    <td align="center" rowspan="7">-</td>
   </tr>
   <tr>
     <td align="center">23-07-2023</td>
@@ -267,7 +267,6 @@ This project aims for students to better understand & of visualization structure
   <tr>
     <td align="center">28-07-2023</td>
     <td align="center">Meeting was cancelled because of my college test.</td>
-    <td align="center">-</td>
   </tr>
   <tr>
     <td align="center">29-07-2023</td>
