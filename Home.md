@@ -271,7 +271,7 @@ This project aims for students to better understand & of visualization structure
   </tr>
   <tr>
     <td align="center">29-07-2023</td>
-    <td align="center">Successfully converted the `table_widget` into popup dialog.</td>
+    <td align="center">Successfully converted the <code>table_widget</code> into popup dialog.</td>
     <td align="center"><a href="https://github.com/iamwatchdogs/Osdag/commit/4627d832fe07a0bc2dae1139a469ef28de710b38" title="goto commit 4627d83">Commit 4627d83</a></td>
   </tr>
   <tr>
