@@ -237,6 +237,50 @@ This project aims for students to better understand & of visualization structure
   <tr>
     <td align="center">20-07-2023</td>
     <td align="center">Finally able to fix the issue for looping the dependent `QComboBox` with the help of a comment from stack overflow. Also replaced the static values with the values from the Database.</td>
-    <td align="center"><a href="" title="goto commit a3ac7e8">Commit a3ac7e8</a></td>
+    <td align="center"><a href="https://github.com/iamwatchdogs/Osdag/commit/a3ac7e834f599c5c2fda58916566d102cf41c921" title="goto commit a3ac7e8">Commit a3ac7e8</a></td>
+  </tr>
+  <tr>
+    <td align="center">21-07-2023</td>
+    <td align="center">Notified mentors that I have resolved the issue and notified the Dev.to the community that the issue was handled.</td>
+    <td align="center"><a href="https://dev.to/iamwatchdogs/facing-issues-while-creating-dependent-qcombobox-1npj#comment-28454" title="goto dev.to post">Dev.to post</a></td>
+  </tr>
+  <tr>
+    <td align="center">22-07-2023</td>
+    <td align="center" rowspan="6">Started working on converting `table_widget` into popup dialog.</td>
+    <td align="center" rowspan="6">-</td>
+  </tr>
+  <tr>
+    <td align="center">23-07-2023</td>
+  </tr>
+  <tr>
+    <td align="center">24-07-2023</td>
+  </tr>
+  <tr>
+    <td align="center">25-07-2023</td>
+  </tr>
+  <tr>
+    <td align="center">26-07-2023</td>
+  </tr>
+  <tr>
+    <td align="center">27-07-2023</td>
+  </tr>
+  <tr>
+    <td align="center">28-07-2023</td>
+    <td align="center">Meeting was cancelled because of my college test.</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td align="center">29-07-2023</td>
+    <td align="center">Successfully converted the `table_widget` into popup dialog.</td>
+    <td align="center"><a href="https://github.com/iamwatchdogs/Osdag/commit/4627d832fe07a0bc2dae1139a469ef28de710b38" title="goto commit 4627d83">Commit 4627d83</a></td>
+  </tr>
+  <tr>
+    <td align="center">30-07-2023</td>
+    <td align="center">Review my code and after testing, I've informed mentors.</td>
+    <td align="center"  rowspan="2"><a href="https://github.com/osdag-admin/Osdag/pull/333/commits/4627d832fe07a0bc2dae1139a469ef28de710b38" title="goto pr#333">PR #333</a></td>
+  </tr>
+  <tr>
+    <td align="center">31-07-2023</td>
+    <td align="center">Gave the demo of my work to sir and made the pull request merge into the truss-connection-dev branch of upstream repo <i>(i.e., osdag-admin/Osdag)</i></td>
   </tr>
 </table>
